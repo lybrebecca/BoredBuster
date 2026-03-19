@@ -3,7 +3,7 @@ import React from 'react';
 
 function HistoryPage({ history, lists }) {
   const doneRecords = history.filter(r => r.action === 'done');
-  const skipRecords = history.filter(r => r.action === 'skip');
+  
 
   const allItems = [];
   Object.values(lists).forEach(list => {

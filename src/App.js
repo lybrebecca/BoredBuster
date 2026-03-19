@@ -16,7 +16,7 @@ function App() {
   const [history, setHistory] = useState([]);
 
   useEffect(() => {
-    const saved = localStorage.getItem('boreBusterData');
+    const saved = localStorage.getItem('BoredBusterData');
     if (saved) {
       const data = JSON.parse(saved);
       setLists(data.lists || {});
@@ -25,7 +25,7 @@ function App() {
   }, []);
 
   useEffect(() => {
-    localStorage.setItem('boreBusterData', JSON.stringify({ lists, history }));
+    localStorage.setItem('BoredBusterData', JSON.stringify({ lists, history }));
   }, [lists, history]);
 
   const addList = (name, items = [], emoji = '📝') => {
